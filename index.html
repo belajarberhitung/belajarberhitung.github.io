@@ -146,8 +146,8 @@
                 <div class="inline-flex items-center justify-center w-20 h-20 md:w-24 md:h-24 bg-gradient-to-br from-yellow-200 to-yellow-400 rounded-full mb-3 md:mb-4 border-4 border-white shadow-lg transform rotate-3 hover:rotate-6 transition duration-300">
                     <svg xmlns="http://www.w3.org/2000/svg" class="w-10 h-10 md:w-12 md:h-12" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="drop-shadow-sm"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/><path d="M8 7h6"/><path d="M8 11h8"/></svg>
                 </div>
-                <h1 class="text-4xl md:text-5xl font-bold text-gradient mb-1 tracking-tight drop-shadow-sm" style="text-wrap: balance;">Belang</h1>
-                <p class="text-base md:text-lg text-gray-600 font-bold bg-white/50 inline-block px-3 py-1 md:px-4 rounded-full border border-white/50 shadow-sm mt-1" style="text-wrap: balance;">Belajar Berhitung</p>
+                <h1 class="text-4xl md:text-5xl font-bold text-gradient tracking-tight drop-shadow-sm" style="text-wrap: balance;">Belang</h1>
+                <p class="text-base md:text-lg text-gray-600 font-bold bg-white/50 inline-block px-3 py-1 md:px-4 rounded-full border border-white/50 shadow-sm" style="text-wrap: balance;">Belajar Berhitung Asik Menyenangkan</p>
             </div>
 
             <form id="login-form" class="space-y-2 md:space-y-3" onsubmit="handleLogin(event)">
@@ -172,13 +172,13 @@
                     </div>
                     <div>
                         <label class="login-label text-purple-500 text-sm md:text-base">Kecamatan</label>
-                        <input type="text" id="input-kecamatan" name="kecamatan" class="login-input" placeholder="Contoh: Gambir" required>
+                        <input type="text" id="input-kecamatan" name="kecamatan" class="login-input" placeholder="Contoh: Wonoasri" required>
                     </div>
                 </div>
 
                 <div>
                     <label class="login-label text-blue-500 text-sm md:text-base">Asal Sekolah</label>
-                    <input type="text" id="input-sekolah" name="sekolah" class="login-input" placeholder="Contoh: SDN 01 Pagi" required>
+                    <input type="text" id="input-sekolah" name="sekolah" class="login-input" placeholder="Contoh: SDN NGADIREJO 03" required>
                 </div>
 
                 <div class="pt-2 mb-4 md:mb-6">
@@ -489,6 +489,7 @@
                 }).catch(err => console.error(err));
             }
 
+            localStorage.setItem('currentUser', JSON.stringify(currentUser));
             setTimeout(() => enterApp(), 1000);
         }
 
@@ -524,6 +525,8 @@
 
         function confirmLogout() {
             logoutModal.classList.add('hidden');
+            
+            localStorage.removeItem('currentUser');
             
             appContainer.style.transition = 'opacity 0.3s ease';
             appContainer.style.opacity = '0';
@@ -853,8 +856,17 @@
             }
         }
 
+        function checkLoginStatus() {
+            const storedUser = localStorage.getItem('currentUser');
+            if (storedUser) {
+                currentUser = JSON.parse(storedUser);
+                enterApp();
+            }
+        }
+
         createNumberGrid();
         loadVoices();
+        checkLoginStatus();
     </script>
 </body>
 </html>
