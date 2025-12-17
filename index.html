@@ -949,6 +949,13 @@
             });
         }
 
+        function addHistoryEntry(mode, scoreEarned) {
+            const now = new Date();
+            const timeString = now.getHours() + ':' + String(now.getMinutes()).padStart(2, '0');
+            currentUser.history.push({ mode: mode, score: scoreEarned, time: timeString });
+            saveUserData();
+        }
+
         // CSS for popup animations (add these to your <style> block or CSS file)
         // @keyframes popup-in {
         //     0% { transform: scale(0.5) translateY(50px); opacity: 0; }
@@ -1300,6 +1307,7 @@
                     if (currentStep >= currentSequence.length) {
                         score += 20; 
                         addScore(20);
+                        addHistoryEntry(gameMode, 20);
                         scoreText.textContent = score;
                         
                         // UPDATE SKOR SORTING JUGA
@@ -1335,6 +1343,7 @@
 
                     score += 10;
                     addScore(10);
+                    addHistoryEntry(gameMode, 10);
                     scoreText.textContent = score;
                     showFeedback("Benar! 🎉", "text-green-500");
                     speak("Benar!");
