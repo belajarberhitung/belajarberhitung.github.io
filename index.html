@@ -2,8 +2,8 @@
 <html lang="id">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>BELANG BELAJAR BERHITUNG</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Belang - Belajar Berhitung</title>
     <script src="https://cdn.tailwindcss.com"></script>
     <style>
         @import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600;700&display=swap');
@@ -76,11 +76,11 @@
 
         .login-input {
             width: 100%;
-            padding: 8px 12px;
+            padding: 12px 16px;
             border: 2px solid #e2e8f0;
             border-radius: 16px;
             font-family: 'Fredoka', sans-serif;
-            font-size: 14px;
+            font-size: 16px; 
             transition: all 0.3s;
             outline: none;
             background-color: rgba(255, 255, 255, 0.9);
@@ -99,7 +99,7 @@
             margin-bottom: 6px;
             font-weight: 700;
             color: #4B5563;
-            font-size: 0.85rem;
+            font-size: 0.95rem;
         }
 
         /* Animations */
@@ -138,20 +138,19 @@
     <div class="bg-blob blob-4"></div>
 
     <!-- ================= LOGIN SCREEN ================= -->
-    <div id="login-screen" class="fixed inset-0 z-50 flex flex-col items-center justify-center px-4 pt-4 pb-4">
-        <div class="glass-panel px-5 py-4 md:px-8 md:py-6 rounded-[1.5rem] md:rounded-[2rem] w-full max-w-sm md:max-w-md animate-pop relative my-auto max-h-[95vh] overflow-y-hidden">
+    <div id="login-screen" class="fixed inset-0 z-50 flex flex-col items-center justify-center p-4 overflow-y-auto transition-opacity duration-500">
+        <div class="glass-panel p-5 md:p-8 rounded-[1.5rem] md:rounded-[2rem] w-full max-w-sm md:max-w-md animate-pop relative overflow-hidden my-auto">
             <div class="absolute top-0 left-0 w-full h-2 bg-gradient-to-r from-pink-400 via-purple-400 to-blue-400"></div>
 
             <div class="text-center mb-6 md:mb-8 mt-2">
                 <div class="inline-flex items-center justify-center w-20 h-20 md:w-24 md:h-24 bg-gradient-to-br from-yellow-200 to-yellow-400 rounded-full mb-3 md:mb-4 border-4 border-white shadow-lg transform rotate-3 hover:rotate-6 transition duration-300">
                     <svg xmlns="http://www.w3.org/2000/svg" class="w-10 h-10 md:w-12 md:h-12" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="drop-shadow-sm"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/><path d="M8 7h6"/><path d="M8 11h8"/></svg>
                 </div>
-                <h1 class="text-4xl md:text-5xl font-bold text-gradient tracking-tight drop-shadow-sm" style="text-wrap: balance;">Belang</h1>
-                <p class="text-base md:text-lg text-gray-600 font-bold bg-white/50 inline-block px-3 py-1 md:px-4 rounded-full border border-white/50 shadow-sm" style="text-wrap: balance;">Belajar Berhitung Asik Menyenangkan</p>
-                <p class="text-xs md:text-sm text-gray-500 font-semibold mt-2">Belajar Mengenal Angka • Game Berhitung • Toko Avatar</p>
+                <h1 class="text-4xl md:text-5xl font-bold text-gradient mb-1 tracking-tight drop-shadow-sm">Belang</h1>
+                <p class="text-base md:text-lg text-gray-600 font-bold bg-white/50 inline-block px-3 py-1 md:px-4 rounded-full border border-white/50 shadow-sm mt-1">Belajar Berhitung</p>
             </div>
 
-            <form id="login-form" class="space-y-2 md:space-y-3" onsubmit="handleLogin(event)">
+            <form id="login-form" class="space-y-4 md:space-y-5" onsubmit="handleLogin(event)">
                 <div>
                     <label class="login-label text-indigo-600 text-sm md:text-base">Nama Lengkap</label>
                     <input type="text" id="input-username" name="username" class="login-input" placeholder="Tulis namamu disini..." required autocomplete="off">
@@ -173,46 +172,31 @@
                     </div>
                     <div>
                         <label class="login-label text-purple-500 text-sm md:text-base">Kecamatan</label>
-                        <input type="text" id="input-kecamatan" name="kecamatan" class="login-input" placeholder="Contoh: Wonoasri" required>
+                        <input type="text" id="input-kecamatan" name="kecamatan" class="login-input" placeholder="Contoh: Gambir" required>
                     </div>
                 </div>
 
                 <div>
                     <label class="login-label text-blue-500 text-sm md:text-base">Asal Sekolah</label>
-                    <input type="text" id="input-sekolah" name="sekolah" class="login-input" placeholder="Contoh: SDN NGADIREJO 03" required>
+                    <input type="text" id="input-sekolah" name="sekolah" class="login-input" placeholder="Contoh: SDN 01 Pagi" required>
                 </div>
 
-                <div class="pt-2 mb-4 md:mb-6">
+                <div class="pt-4 mb-4 md:mb-6">
                     <button id="btn-login-submit" type="submit" class="w-full bg-gradient-to-r from-blue-500 to-indigo-600 hover:from-blue-600 hover:to-indigo-700 text-white font-bold py-3 md:py-3.5 px-4 rounded-2xl shadow-lg shadow-blue-300/50 active:scale-95 transition-all text-base md:text-lg flex items-center justify-center gap-2 transform hover:-translate-y-1">
-                        <span id="btn-text" class="text-sm md:text-base">Mulai Belajar</span>
+                        <span id="btn-text">Mulai Belajar</span>
                         <div id="btn-loader" class="spinner hidden"></div>
                         <svg id="btn-icon" xmlns="http://www.w3.org/2000/svg" class="w-5 h-5 md:w-6 md:h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg>
                     </button>
                 </div>
             </form>
             
-        </div>
-        
-        <div class="text-center pt-3 md:pt- border-t border-gray-100/50 absolute bottom-2 left-0 right-0 z-10">
-            <p class="text-xs md:text-sm font-bold text-blue-600 mb-0.5 tracking-wide">BELANG (Belajar Berhitung v.01)</p>
-            <p class="text-[10px] md:text-xs text-gray-500 font-semibold">Versi 0.1 • Created By Fudak Winduko</p>
+            <div class="text-center pt-3 md:pt-4 border-t border-gray-100/50">
+                <p class="text-[10px] md:text-xs font-bold text-blue-600 mb-0.5 tracking-wide">BELANG (Belajar Berhitung v.01)</p>
+                <p class="text-[9px] md:text-[10px] text-gray-500 font-semibold">Versi 0.1 • Created By Fudak Winduko</p>
+            </div>
         </div>
     </div>
 
-    <!-- ================= LOGOUT CONFIRMATION MODAL ================= -->
-    <div id="confirm-buy-modal" class="fixed inset-0 z-[75] flex items-center justify-center p-4 bg-black/40 backdrop-blur-sm hidden animate-pop">
-        <div class="glass-panel p-6 rounded-3xl w-full max-w-sm text-center shadow-2xl border-2 border-white/50">
-            <div class="w-16 h-16 bg-blue-100 rounded-full flex items-center justify-center mx-auto mb-4 text-blue-500 shadow-inner">
-                <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2a10 10 0 1 0 10 10A10 10 0 0 0 12 2Z"/><path d="M12 18v-6"/><path d="M12 8h.01"/></svg>
-            </div>
-            <h3 class="text-xl font-bold text-gray-800 mb-2">Konfirmasi Pembelian Avatar</h3>
-            <p id="confirm-buy-message" class="text-gray-500 mb-6 text-sm font-medium"></p>
-            <div class="flex gap-3 justify-center">
-                <button onclick="cancelBuyAvatar()" class="px-5 py-2.5 rounded-xl bg-gray-100 text-gray-600 font-bold hover:bg-gray-200 transition">Tidak</button>
-                <button onclick="confirmBuyAvatar()" class="px-5 py-2.5 rounded-xl bg-gradient-to-r from-blue-500 to-indigo-600 text-white font-bold hover:from-blue-600 hover:to-indigo-700 shadow-lg shadow-blue-300/50 transition transform hover:scale-105 active:scale-95">Ya, Beli</button>
-            </div>
-        </div>
-    </div>
     <!-- ================= LOGOUT CONFIRMATION MODAL ================= -->
     <div id="logout-modal" class="fixed inset-0 z-[70] flex items-center justify-center p-4 bg-black/40 backdrop-blur-sm hidden animate-pop">
         <div class="glass-panel p-6 rounded-3xl w-full max-w-sm text-center shadow-2xl border-2 border-white/50">
@@ -224,6 +208,158 @@
             <div class="flex gap-3 justify-center">
                 <button onclick="cancelLogout()" class="px-5 py-2.5 rounded-xl bg-gray-100 text-gray-600 font-bold hover:bg-gray-200 transition">Tidak</button>
                 <button onclick="confirmLogout()" class="px-5 py-2.5 rounded-xl bg-gradient-to-r from-red-500 to-rose-500 text-white font-bold hover:from-red-600 hover:to-rose-600 shadow-lg shadow-red-200 transition transform hover:scale-105 active:scale-95">Ya, Keluar</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- ================= INFO / MATERI MODAL ================= -->
+    <div id="info-modal" class="fixed inset-0 z-[70] flex items-center justify-center p-4 bg-black/40 backdrop-blur-sm hidden animate-pop">
+        <div class="glass-panel w-full max-w-2xl rounded-[2rem] overflow-hidden flex flex-col max-h-[85vh] shadow-2xl">
+            <!-- Header Modal -->
+            <div class="bg-gradient-to-r from-cyan-500 to-blue-500 p-5 flex justify-between items-center text-white shadow-md">
+                <h2 class="text-xl font-bold flex items-center gap-2">
+                    <span class="bg-white/20 p-1.5 rounded-full"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="12" y1="16" x2="12" y2="12"/><line x1="12" y1="8" x2="12.01" y2="8"/></svg></span>
+                    Info Materi
+                </h2>
+                <button onclick="closeInfo()" class="hover:bg-white/20 p-2 rounded-full transition">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+                </button>
+            </div>
+
+            <!-- Body Modal -->
+            <div class="p-6 overflow-y-auto custom-scroll bg-gray-50/50">
+                <div class="text-center mb-6">
+                    <h3 class="text-2xl font-bold text-gray-800">🔢 Tahapan Belajar Angka</h3>
+                    <p class="text-gray-500 text-sm font-medium mt-1">Panduan Matematika Dasar untuk Anak</p>
+                </div>
+
+                <div class="space-y-4">
+                    <!-- Item 1 -->
+                    <div class="bg-white p-4 rounded-2xl border border-blue-100 shadow-sm hover:shadow-md transition">
+                        <div class="flex items-start gap-3">
+                            <div class="bg-blue-100 text-blue-600 font-bold p-2 rounded-lg text-lg min-w-[2.5rem] text-center">1️⃣</div>
+                            <div>
+                                <h4 class="font-bold text-gray-800 text-lg">Pengenalan Konsep Banyak–Sedikit</h4>
+                                <p class="text-xs font-semibold text-blue-500 mb-1 bg-blue-50 inline-block px-2 rounded">Pra-Angka</p>
+                                <p class="text-gray-600 text-sm mt-1">Anak memahami makna jumlah tanpa simbol angka.</p>
+                                <div class="mt-2 bg-gray-50 p-3 rounded-lg text-xs text-gray-600 border border-gray-100">
+                                    <strong>Contoh:</strong> Membandingkan mainan (lebih banyak/sedikit), mengelompokkan benda.<br>
+                                    <span class="text-blue-400 font-semibold">Kata kunci:</span> banyak, sedikit, sama, habis.
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Item 2 -->
+                    <div class="bg-white p-4 rounded-2xl border border-green-100 shadow-sm hover:shadow-md transition">
+                        <div class="flex items-start gap-3">
+                            <div class="bg-green-100 text-green-600 font-bold p-2 rounded-lg text-lg min-w-[2.5rem] text-center">2️⃣</div>
+                            <div>
+                                <h4 class="font-bold text-gray-800 text-lg">Pengenalan Bilangan 1–10</h4>
+                                <p class="text-xs font-semibold text-green-500 mb-1 bg-green-50 inline-block px-2 rounded">Konkret</p>
+                                <p class="text-gray-600 text-sm mt-1">Anak tahu jumlah sesuai bilangan menggunakan benda nyata.</p>
+                                <div class="mt-2 bg-gray-50 p-3 rounded-lg text-xs text-gray-600 border border-gray-100">
+                                    <strong>Contoh:</strong> Menghitung kelereng, jari tangan, atau balok satu per satu.<br>
+                                    <span class="text-green-500 font-semibold">Fokus:</span> menghitung benda satu per satu.
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Item 3 -->
+                    <div class="bg-white p-4 rounded-2xl border border-yellow-100 shadow-sm hover:shadow-md transition">
+                        <div class="flex items-start gap-3">
+                            <div class="bg-yellow-100 text-yellow-600 font-bold p-2 rounded-lg text-lg min-w-[2.5rem] text-center">3️⃣</div>
+                            <div>
+                                <h4 class="font-bold text-gray-800 text-lg">Menghubungkan Angka & Jumlah</h4>
+                                <p class="text-xs font-semibold text-yellow-500 mb-1 bg-yellow-50 inline-block px-2 rounded">Simbolik Awal</p>
+                                <p class="text-gray-600 text-sm mt-1">Memahami bahwa simbol angka mewakili jumlah tertentu.</p>
+                                <div class="mt-2 bg-gray-50 p-3 rounded-lg text-xs text-gray-600 border border-gray-100">
+                                    <strong>Contoh:</strong> Cocokkan angka 5 dengan gambar 5 buah apel.<br>
+                                    <span class="text-yellow-600 font-semibold">Penting:</span> Agar anak tidak hafal tanpa paham.
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Item 4 -->
+                    <div class="bg-white p-4 rounded-2xl border border-purple-100 shadow-sm hover:shadow-md transition">
+                        <div class="flex items-start gap-3">
+                            <div class="bg-purple-100 text-purple-600 font-bold p-2 rounded-lg text-lg min-w-[2.5rem] text-center">4️⃣</div>
+                            <div>
+                                <h4 class="font-bold text-gray-800 text-lg">Mengurutkan Angka</h4>
+                                <p class="text-xs font-semibold text-purple-500 mb-1 bg-purple-50 inline-block px-2 rounded">Urutan & Pola</p>
+                                <p class="text-gray-600 text-sm mt-1">Memahami konsep urutan bilangan (sebelum & sesudah).</p>
+                                <div class="mt-2 bg-gray-50 p-3 rounded-lg text-xs text-gray-600 border border-gray-100">
+                                    <strong>Contoh:</strong> Menyusun kartu angka 1-10, lompat angka di lantai.
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Item 5 -->
+                    <div class="bg-white p-4 rounded-2xl border border-pink-100 shadow-sm hover:shadow-md transition">
+                        <div class="flex items-start gap-3">
+                            <div class="bg-pink-100 text-pink-600 font-bold p-2 rounded-lg text-lg min-w-[2.5rem] text-center">5️⃣</div>
+                            <div>
+                                <h4 class="font-bold text-gray-800 text-lg">Membandingkan Angka</h4>
+                                <p class="text-xs font-semibold text-pink-500 mb-1 bg-pink-50 inline-block px-2 rounded">Nilai Angka</p>
+                                <p class="text-gray-600 text-sm mt-1">Memahami lebih besar (>), lebih kecil (<), atau sama dengan (=).</p>
+                                <div class="mt-2 bg-gray-50 p-3 rounded-lg text-xs text-gray-600 border border-gray-100">
+                                    <strong>Contoh:</strong> Tebak mana yang lebih banyak, 3 permen atau 5 permen?<br>
+                                    <span class="text-pink-500 font-semibold">Tips:</span> Gunakan benda konkret terlebih dulu.
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Item 6 -->
+                    <div class="bg-white p-4 rounded-2xl border border-orange-100 shadow-sm hover:shadow-md transition">
+                        <div class="flex items-start gap-3">
+                            <div class="bg-orange-100 text-orange-600 font-bold p-2 rounded-lg text-lg min-w-[2.5rem] text-center">6️⃣</div>
+                            <div>
+                                <h4 class="font-bold text-gray-800 text-lg">Operasi Hitung Sederhana</h4>
+                                <p class="text-xs font-semibold text-orange-500 mb-1 bg-orange-50 inline-block px-2 rounded">Konkret</p>
+                                <p class="text-gray-600 text-sm mt-1">Penjumlahan & pengurangan dasar dengan benda.</p>
+                                <div class="mt-2 bg-gray-50 p-3 rounded-lg text-xs text-gray-600 border border-gray-100">
+                                    <strong>Contoh:</strong> 2 apel + 1 apel jadi berapa?<br>
+                                    <span class="text-orange-600 font-semibold">Catatan:</span> Gunakan alat peraga sebelum angka.
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Item 7 -->
+                    <div class="bg-white p-4 rounded-2xl border border-teal-100 shadow-sm hover:shadow-md transition">
+                        <div class="flex items-start gap-3">
+                            <div class="bg-teal-100 text-teal-600 font-bold p-2 rounded-lg text-lg min-w-[2.5rem] text-center">7️⃣</div>
+                            <div>
+                                <h4 class="font-bold text-gray-800 text-lg">Operasi Hitung Semi Abstrak</h4>
+                                <p class="text-xs font-semibold text-teal-500 mb-1 bg-teal-50 inline-block px-2 rounded">Gambar → Angka</p>
+                                <p class="text-gray-600 text-sm mt-1">Mulai menghitung menggunakan gambar (tanpa benda nyata).</p>
+                                <div class="mt-2 bg-gray-50 p-3 rounded-lg text-xs text-gray-600 border border-gray-100">
+                                    <strong>Contoh:</strong> Menghitung jumlah gambar lingkaran di kertas, coret untuk pengurangan.
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Item 8 -->
+                    <div class="bg-white p-4 rounded-2xl border border-indigo-100 shadow-sm hover:shadow-md transition">
+                        <div class="flex items-start gap-3">
+                            <div class="bg-indigo-100 text-indigo-600 font-bold p-2 rounded-lg text-lg min-w-[2.5rem] text-center">8️⃣</div>
+                            <div>
+                                <h4 class="font-bold text-gray-800 text-lg">Operasi Hitung Abstrak</h4>
+                                <p class="text-xs font-semibold text-indigo-500 mb-1 bg-indigo-50 inline-block px-2 rounded">Simbol Murni</p>
+                                <p class="text-gray-600 text-sm mt-1">Siap ke matematika formal menggunakan simbol angka saja.</p>
+                                <div class="mt-2 bg-gray-50 p-3 rounded-lg text-xs text-gray-600 border border-gray-100">
+                                    <strong>Contoh:</strong> 5 + 3 = 8 (Tanpa bantuan gambar/benda).<br>
+                                    <span class="text-indigo-600 font-semibold">Peringatan:</span> Tahap ini tidak boleh dipaksakan.
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
             </div>
         </div>
     </div>
@@ -259,7 +395,7 @@
 
                 <div class="mb-8">
                     <h4 class="text-gray-700 font-bold mb-4 flex items-center gap-2 text-lg">
-                        <span class="p-1 bg-purple-100 text-purple-600 rounded-lg"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path><line x1="3" y1="6" x2="21" y2="6"></line><path d="M16 10a4 4 0 0 1-8 0"></path></svg></span>
+                        <span class="p-1 bg-purple-100 text-purple-600 rounded-lg"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg></span>
                         Toko Avatar (Harga: 100)
                     </h4>
                     <div id="avatar-grid" class="grid grid-cols-5 gap-3 sm:gap-4 p-2"></div>
@@ -270,11 +406,11 @@
                         <span class="p-1 bg-orange-100 text-orange-600 rounded-lg"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg></span>
                         Riwayat Bermain
                     </h4>
-                    <div class="bg-white rounded-2xl overflow-y-auto custom-scroll max-h-[200px] border border-gray-100 shadow-sm">
+                    <div class="bg-white rounded-2xl overflow-hidden border border-gray-100 shadow-sm">
                         <table class="w-full text-sm text-left">
                             <thead class="bg-gray-50 text-gray-600 font-bold border-b border-gray-200">
                                 <tr>
-                                    <th class="p-3 pl-4">Username</th>
+                                    <th class="p-3 pl-4">Waktu</th>
                                     <th class="p-3">Game</th>
                                     <th class="p-3 pr-4 text-right">Skor</th>
                                 </tr>
@@ -292,9 +428,14 @@
     <!-- ================= MAIN APP ================= -->
     <div id="app-container" class="w-full flex flex-col items-center py-8 px-4 hidden relative pt-24 md:pt-12">
         
+        <!-- INFO BUTTON (Top Left) -->
+        <button onclick="openInfo()" class="absolute top-4 left-4 z-20 bg-white/80 backdrop-blur-sm p-2 rounded-full shadow-lg border-2 border-white hover:border-cyan-400 hover:text-cyan-600 hover:scale-110 transition text-cyan-500 animate-pop" style="animation-delay: 0.3s;" title="Info Materi">
+            <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="12" y1="16" x2="12" y2="12"/><line x1="12" y1="8" x2="12.01" y2="8"/></svg>
+        </button>
+
         <!-- HEADER KANAN ATAS -->
         <div class="absolute top-4 right-4 z-20 flex items-center gap-3 animate-pop" style="animation-delay: 0.2s;">
-            <!-- SKOR DISPLAY BARU -->
+            <!-- SKOR DISPLAY -->
             <div class="flex items-center gap-2 bg-white/80 backdrop-blur-sm pl-3 pr-4 py-1.5 rounded-full shadow-lg border-2 border-white">
                 <div class="w-8 h-8 rounded-full bg-yellow-100 text-yellow-600 border border-yellow-200 flex items-center justify-center font-bold">
                     <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8"/><line x1="12" y1="16" x2="12" y2="12"/><line x1="12" y1="8" x2="12.01" y2="8"/></svg>
@@ -318,7 +459,10 @@
         <header class="text-center mb-8 w-full animate-pop">
             <h1 class="text-4xl md:text-6xl font-bold text-gradient mb-3 drop-shadow-sm leading-tight pb-1">Aplikasi Belang</h1>
             <h2 class="text-xl md:text-3xl font-bold text-indigo-500 mb-2 drop-shadow-md tracking-wide bg-white/60 backdrop-blur-sm inline-block px-6 py-2 rounded-full transform -rotate-2 border-2 border-indigo-100">Belajar Berhitung</h2>
-            <p id="instruction-text" class="text-gray-600 font-medium text-lg mt-3 bg-white/40 inline-block px-4 py-1 rounded-full">Klik angka untuk mendengarkan suaranya!</p>
+            <p id="instruction-text" class="text-gray-600 font-medium text-lg mt-3 bg-white/40 inline-block px-4 py-1 rounded-full text-center leading-snug">
+                Klik angka untuk mendengarkan suaranya!<br>
+                <span class="text-xs md:text-sm font-bold text-indigo-500">Mengenal Angka, Mengurutkan Dari Kecil, Mengurutkan Dari Besar, Penjumlahan Dan Pengurangan</span>
+            </p>
         </header>
 
         <div class="flex flex-col items-center gap-5 mb-8 w-full max-w-4xl animate-pop" style="animation-delay: 0.1s;">
@@ -340,14 +484,31 @@
                 </div>
 
                 <div class="flex gap-2">
+                    <button onclick="toggleGame('visual-count')" id="btn-visual" class="flex items-center justify-center gap-2 px-4 py-2.5 bg-gradient-to-b from-cyan-400 to-cyan-500 text-white rounded-2xl hover:to-cyan-600 transition font-bold text-sm border-b-4 border-cyan-600 active:border-b-0 active:translate-y-1 h-11 whitespace-nowrap shadow-lg shadow-cyan-200">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z"/><circle cx="12" cy="12" r="3"/></svg>
+                        <span class="hidden sm:inline">Mengenal</span>
+                    </button>
+
                     <button onclick="toggleGame('addition')" id="btn-add" class="flex items-center justify-center gap-2 px-4 py-2.5 bg-gradient-to-b from-green-400 to-green-500 text-white rounded-2xl hover:to-green-600 transition font-bold text-sm border-b-4 border-green-600 active:border-b-0 active:translate-y-1 h-11 whitespace-nowrap shadow-lg shadow-green-200">
                         <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg>
-                        <span class="hidden sm:inline">Game</span> Tambah
+                        <span class="hidden sm:inline">Tambah</span>
                     </button>
 
                     <button onclick="toggleGame('subtraction')" id="btn-sub" class="flex items-center justify-center gap-2 px-4 py-2.5 bg-gradient-to-b from-orange-400 to-orange-500 text-white rounded-2xl hover:to-orange-600 transition font-bold text-sm border-b-4 border-orange-600 active:border-b-0 active:translate-y-1 h-11 whitespace-nowrap shadow-lg shadow-orange-200">
                         <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line></svg>
-                        <span class="hidden sm:inline">Game</span> Kurang
+                        <span class="hidden sm:inline">Kurang</span>
+                    </button>
+                </div>
+
+                <div class="flex gap-2">
+                    <button onclick="toggleGame('sort-asc')" id="btn-sort-asc" class="flex items-center justify-center gap-2 px-4 py-2.5 bg-gradient-to-b from-purple-400 to-purple-500 text-white rounded-2xl hover:to-purple-600 transition font-bold text-sm border-b-4 border-purple-600 active:border-b-0 active:translate-y-1 h-11 whitespace-nowrap shadow-lg shadow-purple-200">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18"/><path d="M7 12h10"/><path d="M10 18h4"/></svg>
+                        <span class="hidden sm:inline">Urutkan</span> Kecil
+                    </button>
+
+                    <button onclick="toggleGame('sort-desc')" id="btn-sort-desc" class="flex items-center justify-center gap-2 px-4 py-2.5 bg-gradient-to-b from-pink-400 to-pink-500 text-white rounded-2xl hover:to-pink-600 transition font-bold text-sm border-b-4 border-pink-600 active:border-b-0 active:translate-y-1 h-11 whitespace-nowrap shadow-lg shadow-pink-200">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M3 18h18"/><path d="M7 12h10"/><path d="M10 6h4"/></svg>
+                        <span class="hidden sm:inline">Urutkan</span> Besar
                     </button>
                 </div>
             </div>
@@ -358,7 +519,9 @@
                         <span class="text-xs text-indigo-500 uppercase tracking-widest font-extrabold mb-2 block">Soal <span id="level-display" class="bg-indigo-100 px-2 py-0.5 rounded text-indigo-700 ml-1">(Level 5)</span></span>
                         <div id="question-container" class="flex items-center justify-center md:justify-start flex-wrap gap-3 text-4xl font-bold text-gray-800 mt-2 min-h-[70px]"></div>
                     </div>
-                    <div class="flex flex-col items-center justify-center bg-gradient-to-br from-gray-50 to-gray-100 px-6 py-3 rounded-2xl border border-gray-200 shadow-inner min-w-[120px]">
+                    
+                    <!-- UPDATED: Diberi ID untuk disembunyikan saat mode sorting -->
+                    <div id="score-sidebar" class="flex flex-col items-center justify-center bg-gradient-to-br from-gray-50 to-gray-100 px-6 py-3 rounded-2xl border border-gray-200 shadow-inner min-w-[120px]">
                         <span class="text-[10px] text-gray-400 font-black uppercase tracking-widest mb-1">SKOR GAME</span>
                         <div id="score-text" class="text-4xl font-black text-green-500 leading-none drop-shadow-sm">0</div>
                     </div>
@@ -368,6 +531,7 @@
         </div>
 
         <div id="grid-container" class="grid grid-cols-4 sm:grid-cols-5 md:grid-cols-8 lg:grid-cols-10 gap-3 md:gap-4 max-w-6xl mx-auto w-full px-2 pb-20"></div>
+
         <footer class="mt-8 text-center text-gray-500 text-sm mb-8 bg-white/60 backdrop-blur-sm py-4 px-8 rounded-full shadow-sm">
             <p class="font-bold text-blue-600">BELANG (Belajar Berhitung v.01)</p>
             <p class="text-xs mt-1">Versi 0.1 • Created By Fudak Winduko</p>
@@ -381,8 +545,12 @@
         const appContainer = document.getElementById('app-container');
         const gridContainer = document.getElementById('grid-container');
         const gamePanel = document.getElementById('game-panel');
+        const scoreSidebar = document.getElementById('score-sidebar'); // NEW
         const btnAdd = document.getElementById('btn-add');
         const btnSub = document.getElementById('btn-sub');
+        const btnSortAsc = document.getElementById('btn-sort-asc');
+        const btnSortDesc = document.getElementById('btn-sort-desc');
+        const btnVisual = document.getElementById('btn-visual');
         const muteBtn = document.getElementById('mute-btn');
         const questionContainer = document.getElementById('question-container');
         const scoreText = document.getElementById('score-text');
@@ -391,6 +559,7 @@
         const levelDisplay = document.getElementById('level-display');
         const logoutModal = document.getElementById('logout-modal');
         const topScoreDisplay = document.getElementById('top-score-display');
+        const infoModal = document.getElementById('info-modal');
         
         const profileModal = document.getElementById('profile-modal');
         const miniAvatar = document.getElementById('mini-avatar');
@@ -412,14 +581,27 @@
             kecamatan: '',
             avatar: '😎', 
             totalScore: 0,
-            unlockedAvatars: ['😎'], // Default free avatar
+            unlockedAvatars: ['😎'], 
             history: []
         };
 
         const availableAvatars = ['😎', '🤖', '🐱', '🐶', '🦊', '🦁', '🐸', '🦄', '🐼', '🐯', '🐮', '🐷', '🐵', '🐣', '🦋'];
+        const visualIcons = ['🍎', '🍌', '🍕', '🚗', '⭐️', '🎈', '🐶', '⚽', '🍦', '🍩', '🚀', '🌺'];
         const AVATAR_PRICE = 100;
 
-        // --- Core Functions ---
+        // Game State for Sorting & Visual
+        let currentSequence = []; 
+        let currentStep = 0;      
+
+        function saveUserData() {
+            // UPDATED: Kunci penyimpanan sekarang mencakup kecamatan juga
+            const key = `belang_user_${currentUser.name}_${currentUser.kelas}_${currentUser.kecamatan}_${currentUser.sekolah}`;
+            localStorage.setItem(key, JSON.stringify(currentUser));
+            
+            // Simpan key sesi aktif agar saat refresh tetap login
+            localStorage.setItem('belang_active_session', key);
+        }
+
         function updateScoreUI() {
             topScoreDisplay.textContent = currentUser.totalScore;
             modalTotalScore.textContent = currentUser.totalScore;
@@ -428,38 +610,35 @@
         function addScore(amount) {
             currentUser.totalScore += amount;
             updateScoreUI();
-            localStorage.setItem('currentUser', JSON.stringify(currentUser));
-            
-            // Visual feedback on top score
+            saveUserData();
             topScoreDisplay.parentElement.classList.add('scale-110', 'bg-yellow-50');
             setTimeout(() => topScoreDisplay.parentElement.classList.remove('scale-110', 'bg-yellow-50'), 200);
         }
 
         function buyAvatar(av) {
             if (currentUser.unlockedAvatars.includes(av)) {
-                // Already unlocked, select it
                 currentUser.avatar = av;
                 miniAvatar.textContent = av;
                 modalAvatar.textContent = av;
-                localStorage.setItem('currentUser', JSON.stringify(currentUser));
-                openProfile(); // Refresh grid
-                    showToast("Avatar dipilih!", "success");
+                openProfile(); 
+                speak("Avatar dipilih");
+                saveUserData();
             } else {
-                // Buy it
                 if (currentUser.totalScore >= AVATAR_PRICE) {
-                    showConfirmBuyModal(av, AVATAR_PRICE);
-                        currentUser.avatar = currentAvatarToBuy;
+                    if(confirm(`Beli avatar ${av} seharga 100 poin?`)) {
                         currentUser.totalScore -= AVATAR_PRICE;
-                        currentUser.unlockedAvatars.push(currentAvatarToBuy);
+                        currentUser.unlockedAvatars.push(av);
+                        currentUser.avatar = av;
+                        miniAvatar.textContent = av;
+                        modalAvatar.textContent = av;
                         updateScoreUI();
-                        localStorage.setItem('currentUser', JSON.stringify(currentUser));
-                        miniAvatar.textContent = currentAvatarToBuy;
-                        modalAvatar.textContent = currentAvatarToBuy;
-                        
                         openProfile();
-                    showToast("Avatar berhasil dibeli!", "success");
+                        speak("Avatar berhasil dibeli!");
+                        saveUserData();
+                    }
                 } else {
-                    showToast("Maaf, poin kamu belum cukup.", "error");
+                    speak("Poin tidak cukup");
+                    alert("Maaf, poin kamu belum cukup. Kumpulkan lagi ya!");
                 }
             }
         }
@@ -484,14 +663,31 @@
             btnSubmit.disabled = true;
             btnSubmit.classList.add('opacity-75', 'cursor-not-allowed');
 
-            const formData = { username, kelas, sekolah, kecamatan };
+            // UPDATED: Menggunakan 4 data (Nama, Kelas, Kecamatan, Sekolah) untuk kunci unik
+            const storageKey = `belang_user_${username}_${kelas}_${kecamatan}_${sekolah}`;
+            const savedData = localStorage.getItem(storageKey);
+            
+            // Simpan key sesi ini sebagai sesi aktif
+            localStorage.setItem('belang_active_session', storageKey);
 
-            currentUser.name = username;
-            currentUser.kelas = kelas;
-            currentUser.sekolah = sekolah;
-            currentUser.kecamatan = kecamatan;
+            if (savedData) {
+                currentUser = JSON.parse(savedData);
+                // Kita tidak perlu memaksa update kecamatan lagi karena sudah menjadi bagian dari kunci unik
+            } else {
+                currentUser = {
+                    name: username,
+                    kelas: kelas,
+                    sekolah: sekolah,
+                    kecamatan: kecamatan,
+                    avatar: '😎',
+                    totalScore: 0,
+                    unlockedAvatars: ['😎'],
+                    history: []
+                };
+            }
             updateScoreUI();
 
+            const formData = { username, kelas, sekolah, kecamatan };
             if (GOOGLE_SCRIPT_URL) {
                 fetch(GOOGLE_SCRIPT_URL, {
                     method: 'POST', mode: 'no-cors', 
@@ -500,7 +696,6 @@
                 }).catch(err => console.error(err));
             }
 
-            localStorage.setItem('currentUser', JSON.stringify(currentUser));
             setTimeout(() => enterApp(), 1000);
         }
 
@@ -510,7 +705,6 @@
             miniAvatar.textContent = currentUser.avatar;
 
             loginScreen.style.opacity = '0';
-            loginScreen.style.transition = 'opacity 0.5s ease';
             
             setTimeout(() => {
                 loginScreen.classList.add('hidden');
@@ -530,78 +724,24 @@
             logoutModal.classList.remove('hidden');
         }
 
-        function cancelBuyAvatar() {
-            confirmBuyModal.classList.add('hidden');
-            currentAvatarToBuy = null;
-            showToast("Pembelian avatar dibatalkan.", "error");
+        function cancelLogout() {
+            logoutModal.classList.add('hidden');
         }
-
-        const confirmBuyModal = document.getElementById('confirm-buy-modal');
-        const confirmBuyMessage = document.getElementById('confirm-buy-message');
-        let currentAvatarToBuy = null;
-
-        function showConfirmBuyModal(avatar, price) {
-            currentAvatarToBuy = avatar;
-            confirmBuyMessage.textContent = `Beli avatar ${avatar} seharga ${price} poin?`;
-            confirmBuyModal.classList.remove('hidden');
-        }
-
-        function confirmBuyAvatar() {
-            confirmBuyModal.classList.add('hidden');
-            if (currentAvatarToBuy) {
-                // Logic to proceed with buying avatar
-                // This part was moved from buyAvatar's confirm block
-                // We need to ensure that the logic here matches the 'if (confirm(...))' block
-                
-                // Re-evaluate the score check as a safety measure, though it should be true if modal was shown
-                if (currentUser.totalScore >= AVATAR_PRICE) {
-                    currentUser.totalScore -= AVATAR_PRICE;
-                    currentUser.unlockedAvatars.push(currentAvatarToBuy);
-                    updateScoreUI();
-                    localStorage.setItem('currentUser', JSON.stringify(currentUser));
-                    
-                    // Auto select
-                    currentUser.avatar = currentAvatarToBuy;
-                    miniAvatar.textContent = currentAvatarToBuy;
-                    modalAvatar.textContent = currentAvatarToBuy;
-                    
-                    openProfile();
-                    showToast("Avatar berhasil dibeli!", "success");
-                } else {
-                    // This case should ideally not happen if showConfirmBuyModal is called correctly
-                    showToast("Poin tidak cukup untuk membeli avatar ini.", "error");
-                }
-            }
-            currentAvatarToBuy = null;
-        }
-
-        const toastContainer = document.getElementById('toast-container');
-        const toastMessage = document.getElementById('toast-message');
-        let toastTimeout;
-
-        function showToast(message, type = 'success') {
-            clearTimeout(toastTimeout);
-
-            toastMessage.textContent = message;
-            toastMessage.className = `bg-${type === 'success' ? 'green' : 'red'}-500 text-white px-5 py-3 rounded-xl shadow-lg flex items-center gap-3 transform translate-y-0 opacity-100 transition-all duration-300 ease-out-back`;
-            
-            toastTimeout = setTimeout(() => {
-                toastMessage.className = `bg-${type === 'success' ? 'green' : 'red'}-500 text-white px-5 py-3 rounded-xl shadow-lg flex items-center gap-3 transform translate-y-full opacity-0 transition-all duration-300 ease-out-back`;
-            }, 3000);
-        }
-
-
 
         function confirmLogout() {
             logoutModal.classList.add('hidden');
+            saveUserData(); // Ensure saved before exit
             
-            localStorage.removeItem('currentUser');
+            // Hapus sesi aktif
+            localStorage.removeItem('belang_active_session');
             
             appContainer.style.transition = 'opacity 0.3s ease';
             appContainer.style.opacity = '0';
             setTimeout(() => {
                 appContainer.classList.add('hidden');
                 loginScreen.classList.remove('hidden');
+                // loginScreen.style.opacity = '0'; // reset opacity first
+                void loginScreen.offsetWidth; // trigger reflow
                 loginScreen.style.opacity = '1';
                 
                 const btnSubmit = document.getElementById('btn-login-submit');
@@ -611,12 +751,17 @@
                 btnSubmit.disabled = false;
                 btnSubmit.classList.remove('opacity-75', 'cursor-not-allowed');
                 
+                // Clear inputs for fresh start visual, but localstorage remains
                 document.getElementById('input-username').value = '';
                 
                 stopGame();
                 synth.cancel();
             }, 300);
         }
+
+        // Info Modal Functions
+        function openInfo() { infoModal.classList.remove('hidden'); }
+        function closeInfo() { infoModal.classList.add('hidden'); }
 
         function openProfile() {
             modalUsername.textContent = currentUser.name;
@@ -625,7 +770,6 @@
             modalAvatar.textContent = currentUser.avatar;
             updateScoreUI();
 
-            // Render Shop Grid
             avatarGrid.innerHTML = '';
             availableAvatars.forEach(av => {
                 const isUnlocked = currentUser.unlockedAvatars.includes(av);
@@ -640,13 +784,7 @@
                 if (isUnlocked) {
                     btn.textContent = av;
                 } else {
-                    btn.innerHTML = `
-                        <span class="opacity-50 text-xl">${av}</span>
-                        <div class="absolute inset-0 flex flex-col items-center justify-center bg-black/10 rounded-2xl">
-                            <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" class="text-gray-600 mb-0.5"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg>
-                            <span class="text-[8px] font-bold bg-yellow-300 px-1 rounded text-yellow-900">100</span>
-                        </div>
-                    `;
+                    btn.innerHTML = `<span class="opacity-50 text-xl">${av}</span><div class="absolute inset-0 flex flex-col items-center justify-center bg-black/10 rounded-2xl"><svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" class="text-gray-600 mb-0.5"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg><span class="text-[8px] font-bold bg-yellow-300 px-1 rounded text-yellow-900">100</span></div>`;
                 }
                 
                 btn.onclick = () => buyAvatar(av);
@@ -660,9 +798,16 @@
                 [...currentUser.history].reverse().slice(0, 10).forEach(h => {
                     const row = document.createElement('tr');
                     row.className = "hover:bg-blue-50/50 transition border-b border-gray-50 last:border-0";
+                    let modeText = '';
+                    if (h.mode === 'addition') modeText = 'Penjumlahan';
+                    else if (h.mode === 'subtraction') modeText = 'Pengurangan';
+                    else if (h.mode === 'sort-asc') modeText = 'Urutkan Kecil';
+                    else if (h.mode === 'sort-desc') modeText = 'Urutkan Besar';
+                    else if (h.mode === 'visual-count') modeText = 'Mengenal Angka';
+
                     row.innerHTML = `
-                        <td class="p-3 pl-4 text-gray-500 text-xs font-mono">${h.username}</td>
-                        <td class="p-3 font-bold text-gray-700">${h.mode.startsWith('Klik Angka') ? h.mode : (h.mode === 'addition' ? 'Penjumlahan' : 'Pengurangan')}</td>
+                        <td class="p-3 pl-4 text-gray-500 text-xs font-mono">${h.time}</td>
+                        <td class="p-3 font-bold text-gray-700">${modeText}</td>
                         <td class="p-3 pr-4 text-right font-black text-green-500">+${h.score}</td>
                     `;
                     historyList.appendChild(row);
@@ -672,11 +817,16 @@
             profileModal.classList.remove('hidden');
         }
 
-        function closeProfile() {
-            profileModal.classList.add('hidden');
+        function closeProfile() { profileModal.classList.add('hidden'); }
+        function changeAvatar(av) {
+            currentUser.avatar = av;
+            miniAvatar.textContent = av;
+            modalAvatar.textContent = av;
+            openProfile(); 
+            speak("Avatar diganti");
+            saveUserData();
         }
 
-        // --- Game Logic ---
         let gameMode = null; 
         let isMuted = false;
         let currentAnswer = 0;
@@ -752,18 +902,35 @@
                 const now = new Date();
                 const timeString = now.getHours() + ':' + String(now.getMinutes()).padStart(2, '0');
                 currentUser.history.push({ mode: gameMode, score: score, time: timeString });
-                localStorage.setItem('currentUser', JSON.stringify(currentUser));
+                saveUserData();
             }
 
             gameMode = null;
             gamePanel.classList.add('hidden');
-            instructionText.textContent = "Klik angka untuk mendengarkan suaranya!";
-            
+            scoreSidebar.classList.remove('hidden'); // Show sidebar back
+            instructionText.innerHTML = `Klik angka untuk mendengarkan suaranya!<br><span class="text-xs md:text-sm font-bold text-indigo-500">Mengenal Angka, Mengurutkan Dari Kecil, Mengurutkan Dari Besar, Penjumlahan Dan Pengurangan</span>`;
+            resetGameButtons();
+        }
+
+        function resetGameButtons() {
+            // Reset Visual Button
+            btnVisual.className = "flex items-center justify-center gap-2 px-4 py-2.5 bg-gradient-to-b from-cyan-400 to-cyan-500 text-white rounded-2xl hover:to-cyan-600 transition font-bold text-sm border-b-4 border-cyan-600 active:border-b-0 active:translate-y-1 h-11 whitespace-nowrap shadow-lg shadow-cyan-200";
+            btnVisual.innerHTML = `<svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z"/><circle cx="12" cy="12" r="3"/></svg> <span class="hidden sm:inline">Mengenal</span>`;
+
+            // Reset Add Button
             btnAdd.className = "flex items-center justify-center gap-2 px-4 py-2.5 bg-gradient-to-b from-green-400 to-green-500 text-white rounded-2xl hover:to-green-600 transition font-bold text-sm border-b-4 border-green-600 active:border-b-0 active:translate-y-1 h-11 whitespace-nowrap shadow-lg shadow-green-200";
-            btnAdd.innerHTML = `<svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg> <span class="hidden sm:inline">Game</span> Tambah`;
+            btnAdd.innerHTML = `<svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg> <span class="hidden sm:inline">Tambah</span>`;
             
+            // Reset Sub Button
             btnSub.className = "flex items-center justify-center gap-2 px-4 py-2.5 bg-gradient-to-b from-orange-400 to-orange-500 text-white rounded-2xl hover:to-orange-600 transition font-bold text-sm border-b-4 border-orange-600 active:border-b-0 active:translate-y-1 h-11 whitespace-nowrap shadow-lg shadow-orange-200";
-            btnSub.innerHTML = `<svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line></svg> <span class="hidden sm:inline">Game</span> Kurang`;
+            btnSub.innerHTML = `<svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line></svg> <span class="hidden sm:inline">Kurang</span>`;
+
+            // ... existing sort buttons reset ...
+            btnSortAsc.className = "flex items-center justify-center gap-2 px-4 py-2.5 bg-gradient-to-b from-purple-400 to-purple-500 text-white rounded-2xl hover:to-purple-600 transition font-bold text-sm border-b-4 border-purple-600 active:border-b-0 active:translate-y-1 h-11 whitespace-nowrap shadow-lg shadow-purple-200";
+            btnSortAsc.innerHTML = `<svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18"/><path d="M7 12h10"/><path d="M10 18h4"/></svg> <span class="hidden sm:inline">Urutkan</span> Kecil`;
+
+            btnSortDesc.className = "flex items-center justify-center gap-2 px-4 py-2.5 bg-gradient-to-b from-pink-400 to-pink-500 text-white rounded-2xl hover:to-pink-600 transition font-bold text-sm border-b-4 border-pink-600 active:border-b-0 active:translate-y-1 h-11 whitespace-nowrap shadow-lg shadow-pink-200";
+            btnSortDesc.innerHTML = `<svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M3 18h18"/><path d="M7 12h10"/><path d="M10 6h4"/></svg> <span class="hidden sm:inline">Urutkan</span> Besar`;
         }
 
         function startGame(mode) {
@@ -771,29 +938,47 @@
                  const now = new Date();
                  const timeString = now.getHours() + ':' + String(now.getMinutes()).padStart(2, '0');
                  currentUser.history.push({ mode: gameMode, score: score, time: timeString });
-                 localStorage.setItem('currentUser', JSON.stringify(currentUser));
+                 saveUserData();
             }
 
             gameMode = mode;
             score = 0; 
             scoreText.textContent = score;
             gamePanel.classList.remove('hidden');
-            instructionText.textContent = mode === 'addition' ? "Jawab soal Penjumlahan!" : "Jawab soal Pengurangan!";
-            
-            // Reset buttons
-            btnAdd.className = "flex items-center justify-center gap-2 px-4 py-2.5 bg-gradient-to-b from-green-400 to-green-500 text-white rounded-2xl hover:to-green-600 transition font-bold text-sm border-b-4 border-green-600 active:border-b-0 active:translate-y-1 h-11 whitespace-nowrap shadow-lg shadow-green-200";
-            btnSub.className = "flex items-center justify-center gap-2 px-4 py-2.5 bg-gradient-to-b from-orange-400 to-orange-500 text-white rounded-2xl hover:to-orange-600 transition font-bold text-sm border-b-4 border-orange-600 active:border-b-0 active:translate-y-1 h-11 whitespace-nowrap shadow-lg shadow-orange-200";
-            btnAdd.innerHTML = `<svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg> <span class="hidden sm:inline">Game</span> Tambah`;
-            btnSub.innerHTML = `<svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line></svg> <span class="hidden sm:inline">Game</span> Kurang`;
+            resetGameButtons();
+
+            // Toggle Sidebar Score Visibility
+            if (mode.startsWith('sort')) {
+                scoreSidebar.classList.add('hidden');
+            } else {
+                scoreSidebar.classList.remove('hidden');
+            }
 
             if (mode === 'addition') {
+                instructionText.textContent = "Jawab soal Penjumlahan!";
                 btnAdd.className = "flex items-center justify-center gap-2 px-4 py-2.5 bg-gradient-to-b from-green-600 to-green-700 text-white rounded-2xl transition font-bold text-sm border-green-800 shadow-inner h-11 whitespace-nowrap transform scale-95 ring-2 ring-green-300";
                 btnAdd.innerHTML = `Stop`;
                 speak("Ayo main penjumlahan!");
-            } else {
+            } else if (mode === 'subtraction') {
+                instructionText.textContent = "Jawab soal Pengurangan!";
                 btnSub.className = "flex items-center justify-center gap-2 px-4 py-2.5 bg-gradient-to-b from-orange-600 to-orange-700 text-white rounded-2xl transition font-bold text-sm border-orange-800 shadow-inner h-11 whitespace-nowrap transform scale-95 ring-2 ring-orange-300";
                 btnSub.innerHTML = `Stop`;
                 speak("Ayo main pengurangan!");
+            } else if (mode === 'visual-count') {
+                instructionText.textContent = "Hitung jumlah gambarnya!";
+                btnVisual.className = "flex items-center justify-center gap-2 px-4 py-2.5 bg-gradient-to-b from-cyan-600 to-cyan-700 text-white rounded-2xl transition font-bold text-sm border-cyan-800 shadow-inner h-11 whitespace-nowrap transform scale-95 ring-2 ring-cyan-300";
+                btnVisual.innerHTML = `Stop`;
+                speak("Hitung gambarnya");
+            } else if (mode === 'sort-asc') {
+                instructionText.textContent = "Urutkan dari yang Terkecil!";
+                btnSortAsc.className = "flex items-center justify-center gap-2 px-4 py-2.5 bg-gradient-to-b from-purple-600 to-purple-700 text-white rounded-2xl transition font-bold text-sm border-purple-800 shadow-inner h-11 whitespace-nowrap transform scale-95 ring-2 ring-purple-300";
+                btnSortAsc.innerHTML = `Stop`;
+                speak("Urutkan dari yang terkecil");
+            } else if (mode === 'sort-desc') {
+                instructionText.textContent = "Urutkan dari yang Terbesar!";
+                btnSortDesc.className = "flex items-center justify-center gap-2 px-4 py-2.5 bg-gradient-to-b from-pink-600 to-pink-700 text-white rounded-2xl transition font-bold text-sm border-pink-800 shadow-inner h-11 whitespace-nowrap transform scale-95 ring-2 ring-pink-300";
+                btnSortDesc.innerHTML = `Stop`;
+                speak("Urutkan dari yang terbesar");
             }
             generateQuestion();
         }
@@ -801,6 +986,9 @@
         function generateQuestion() {
             let num1, num2;
             const maxVal = getMaxNumberForLevel(); 
+            currentSequence = [];
+            currentStep = 0;
+
             if (gameMode === 'addition') {
                 const effectiveMax = Math.max(2, maxVal);
                 num1 = Math.floor(Math.random() * (effectiveMax - 1)) + 1;
@@ -814,54 +1002,249 @@
                 num2 = Math.floor(Math.random() * (num1 - 1)) + 1;
                 currentAnswer = num1 - num2;
                 renderQuestionHTML(num1, '-', num2);
+            } else if (gameMode === 'visual-count') {
+                const target = Math.floor(Math.random() * maxVal) + 1;
+                currentAnswer = target;
+                renderVisualQuestion(target);
+            } else if (gameMode.startsWith('sort')) {
+                const set = new Set();
+                while(set.size < 5) {
+                    set.add(Math.floor(Math.random() * maxVal) + 1);
+                }
+                const numbers = Array.from(set);
+                if (gameMode === 'sort-asc') currentSequence = [...numbers].sort((a, b) => a - b);
+                else currentSequence = [...numbers].sort((a, b) => b - a);
+                renderSortingQuestion(numbers);
             }
+        }
+
+        function renderVisualQuestion(count) {
+            questionContainer.innerHTML = '';
+            // Pilih ikon acak
+            const icon = visualIcons[Math.floor(Math.random() * visualIcons.length)];
+            
+            const wrapper = document.createElement('div');
+            wrapper.className = "flex flex-wrap justify-center gap-1 p-2 bg-white/50 rounded-xl w-full";
+            
+            for(let i=0; i<count; i++) {
+                const span = document.createElement('span');
+                span.textContent = icon;
+                span.className = "text-2xl animate-pop";
+                span.style.animationDelay = `${i * 0.05}s`;
+                wrapper.appendChild(span);
+            }
+            
+            const label = document.createElement('div');
+            label.className = "w-full text-center text-xs text-gray-500 font-bold mt-1";
+            label.textContent = "Ada berapa?";
+            
+            questionContainer.className = "flex items-center justify-center md:justify-start flex-wrap gap-3 text-4xl font-bold text-gray-800 mt-2 min-h-[70px]";
+            questionContainer.appendChild(wrapper);
+            questionContainer.appendChild(label);
         }
 
         function renderQuestionHTML(n1, operator, n2) {
             questionContainer.innerHTML = ''; 
-            const createNumBadge = (num) => {
-                const badge = document.createElement('div');
-                badge.className = "bg-white px-4 py-2 rounded-2xl border-b-4 border-indigo-200 shadow-sm cursor-pointer hover:bg-indigo-50 hover:border-indigo-300 active:scale-95 active:border-b-0 active:translate-y-1 transition-all select-none min-w-[3.5rem] text-center flex items-center justify-center";
-                badge.textContent = num;
-                badge.title = "Klik untuk dengar suara";
-                badge.onclick = () => {
-                     speak(num);
-                     badge.classList.add('bg-blue-100', 'border-blue-400');
-                     setTimeout(() => badge.classList.remove('bg-blue-100', 'border-blue-400'), 200);
-                };
-                return badge;
+            // Ubah layout container agar item sejajar di bawah (align numbers)
+            questionContainer.className = "flex items-end justify-center md:justify-start flex-wrap gap-2 md:gap-4 mt-2 min-h-[140px]";
+
+            // 1. Pilih Ikon Berbeda untuk Visualisasi
+            const icon1 = visualIcons[Math.floor(Math.random() * visualIcons.length)];
+            let icon2 = visualIcons[Math.floor(Math.random() * visualIcons.length)];
+            
+            // Pastikan ikon kedua berbeda dari yang pertama
+            while (icon1 === icon2) {
+                icon2 = visualIcons[Math.floor(Math.random() * visualIcons.length)];
+            }
+
+            // Fungsi Helper untuk Membuat Grid Visual
+            const createVisuals = (count, icon) => {
+                const container = document.createElement('div');
+                // Grid layout max 5 kolom agar rapi ke atas
+                container.className = "grid grid-cols-5 gap-0.5 mb-3 justify-items-center";
+                
+                // Sesuaikan ukuran ikon jika jumlah banyak
+                const sizeClass = count > 20 ? "text-[10px]" : (count > 10 ? "text-xs" : "text-base md:text-lg");
+                
+                for(let i=0; i<count; i++) {
+                    const span = document.createElement('span');
+                    span.textContent = icon;
+                    span.className = `${sizeClass} leading-none animate-pop`;
+                    span.style.animationDelay = `${i * 0.02}s`;
+                    container.appendChild(span);
+                }
+                return container;
             };
+
+            // Fungsi Helper membuat Grup (Visual + Angka)
+            const createGroup = (num, icon) => {
+                const wrapper = document.createElement('div');
+                wrapper.className = "flex flex-col items-center justify-end";
+                
+                // Tampilkan visual di atas angka
+                if (num <= 50) { 
+                    wrapper.appendChild(createVisuals(num, icon));
+                }
+
+                const badge = document.createElement('div');
+                badge.className = "bg-white px-3 md:px-5 py-2 md:py-3 rounded-2xl border-b-4 border-indigo-200 shadow-sm cursor-pointer hover:bg-indigo-50 hover:border-indigo-300 active:scale-95 active:border-b-0 active:translate-y-1 transition-all select-none min-w-[3.5rem] md:min-w-[4.5rem] text-center flex items-center justify-center font-bold text-3xl md:text-4xl text-gray-700 z-10 relative";
+                badge.textContent = num;
+                badge.onclick = () => { speak(num); };
+                wrapper.appendChild(badge);
+                
+                return wrapper;
+            };
+
             const createOp = (op) => {
                 const span = document.createElement('span');
                 span.textContent = op;
-                span.className = "mx-1 text-gray-400 font-black";
+                // Padding bottom agar sejajar dengan angka
+                span.className = "mx-0 md:mx-2 text-gray-400 font-black text-3xl md:text-5xl pb-3 md:pb-4";
                 return span;
             };
-            questionContainer.appendChild(createNumBadge(n1));
+
+            // Render Elemen
+            questionContainer.appendChild(createGroup(n1, icon1));
             questionContainer.appendChild(createOp(operator));
-            questionContainer.appendChild(createNumBadge(n2));
+            questionContainer.appendChild(createGroup(n2, icon2));
             questionContainer.appendChild(createOp('='));
+            
+            // Tanda Tanya (?)
+            const qWrapper = document.createElement('div');
+            qWrapper.className = "flex flex-col items-center justify-end pb-3 md:pb-4";
             const qMark = document.createElement('span');
+            qMark.id = 'q-mark';
             qMark.textContent = '?';
-            qMark.className = "text-indigo-500 px-2 animate-pulse";
-            questionContainer.appendChild(qMark);
+            qMark.className = "text-indigo-500 px-2 animate-pulse font-bold text-4xl md:text-5xl";
+            qWrapper.appendChild(qMark);
+            questionContainer.appendChild(qWrapper);
+        }
+
+        function renderSortingQuestion(numbers) {
+            questionContainer.innerHTML = '';
+            
+            // Layout container: Center alignment
+            questionContainer.className = "flex flex-col items-center justify-center w-full mt-2";
+
+            // WRAPPER HEADER (Instruction + Score)
+            const headerWrapper = document.createElement('div');
+            headerWrapper.className = "flex flex-col md:flex-row items-center gap-3 md:gap-6 mb-4 md:mb-6 animate-pop w-full justify-center";
+
+            const label = document.createElement('div');
+            label.className = "text-sm md:text-base text-indigo-500 font-bold bg-indigo-50 px-4 py-2 md:px-6 rounded-full border border-indigo-100 shadow-sm text-center whitespace-nowrap";
+            label.innerHTML = gameMode === 'sort-asc' 
+                ? "👇 Urutkan dari yang <b>TERKECIL</b>:" 
+                : "👇 Urutkan dari yang <b>TERBESAR</b>:";
+            
+            // SKOR BADGE KHUSUS SORTING
+            const scoreBadge = document.createElement('div');
+            scoreBadge.className = "bg-white border-2 border-green-400 text-green-600 px-4 py-2 rounded-full font-bold shadow-sm flex items-center gap-2 transform transition-transform";
+            scoreBadge.innerHTML = `<span>⭐ Skor:</span> <span id="sorting-score-display" class="text-xl">${score}</span>`;
+
+            headerWrapper.appendChild(label);
+            headerWrapper.appendChild(scoreBadge);
+            questionContainer.appendChild(headerWrapper);
+
+            const cardsContainer = document.createElement('div');
+            // UPDATED: 
+            // 1. overflow-x-auto: Mengaktifkan scroll horizontal (cursor geser) jika konten melebar.
+            // 2. flex-nowrap: Memaksa kartu tetap satu baris.
+            // 3. justify-start: Agar scroll dimulai dari kiri di layar kecil.
+            // 4. md:justify-center: Di layar besar, jika muat, kartu akan di tengah agar rapi.
+            cardsContainer.className = "flex flex-nowrap items-center gap-3 md:gap-5 w-full overflow-x-auto pb-6 pt-2 px-4 custom-scroll md:justify-center justify-start min-h-[140px]";
+
+            numbers.forEach((num, index) => {
+                const badge = document.createElement('div');
+                badge.id = `sort-badge-${num}`;
+                // UPDATED Styling Responsif:
+                // w-16 (HP) -> sm:w-20 (Tablet) -> md:w-24 (Laptop)
+                // flex-shrink-0: Mencegah kartu gepeng, memaksa scroll muncul jika sempit.
+                badge.className = "sort-badge flex-shrink-0 bg-white text-gray-600 rounded-2xl border-b-[4px] md:border-b-[6px] border-gray-200 shadow-lg select-none w-16 h-16 sm:w-20 sm:h-20 md:w-24 md:h-24 flex items-center justify-center font-black text-2xl sm:text-3xl md:text-5xl transition-all transform hover:-translate-y-2 relative overflow-hidden group";
+                
+                // Animasi muncul berurutan (Pop-in)
+                badge.style.animation = `popIn 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275) ${index * 0.1}s forwards`;
+                badge.style.opacity = '0'; 
+                
+                badge.textContent = num;
+                cardsContainer.appendChild(badge);
+            });
+
+            questionContainer.appendChild(cardsContainer);
         }
 
         function handleAnswer(number, btnElement) {
-            if (number === currentAnswer) {
-                score += 10;
-                addScore(10); // Tambah 10 koin
-                scoreText.textContent = score;
-                showFeedback("Benar! 🎉", "text-green-500");
-                speak("Benar!");
-                btnElement.classList.add('correct-anim');
-                setTimeout(() => btnElement.classList.remove('correct-anim'), 500);
-                setTimeout(generateQuestion, 1500);
+            if (gameMode.startsWith('sort')) {
+                const expectedNumber = currentSequence[currentStep];
+                
+                if (number === expectedNumber) {
+                    speak(number);
+                    btnElement.classList.add('correct-anim');
+                    setTimeout(() => btnElement.classList.remove('correct-anim'), 500);
+                    
+                    const badge = document.getElementById(`sort-badge-${number}`);
+                    if (badge) {
+                        // Efek saat angka benar terjawab: Jadi Hijau
+                        badge.classList.remove('bg-white', 'border-gray-200', 'text-gray-600');
+                        badge.classList.add('bg-gradient-to-br', 'from-green-400', 'to-emerald-500', 'border-green-600', 'text-white', 'scale-110', 'z-10', 'shadow-xl', 'shadow-green-200');
+                        // Reset border width di inline style agar konsisten
+                        badge.style.borderBottomWidth = window.innerWidth >= 768 ? '6px' : '4px'; 
+                        
+                        // Tambah ikon checklist kecil
+                        badge.innerHTML = `${number} <span class="absolute top-0.5 right-0.5 md:top-1 md:right-1 text-[8px] md:text-sm">✨</span>`;
+                    }
+
+                    currentStep++;
+
+                    if (currentStep >= currentSequence.length) {
+                        score += 20; 
+                        addScore(20);
+                        scoreText.textContent = score;
+                        
+                        // UPDATE SKOR SORTING JUGA
+                        const sortScore = document.getElementById('sorting-score-display');
+                        if(sortScore) {
+                            sortScore.textContent = score;
+                            sortScore.parentElement.classList.add('scale-110', 'bg-green-50');
+                            setTimeout(() => sortScore.parentElement.classList.remove('scale-110', 'bg-green-50'), 300);
+                        }
+
+                        showFeedback("Hebat! 🎉", "text-green-500");
+                        speak("Luar biasa!");
+                        setTimeout(generateQuestion, 1500);
+                    }
+                } else {
+                    showFeedback("Salah urutan! 😅", "text-red-500");
+                    speak("Coba lagi");
+                    btnElement.classList.add('shake');
+                    setTimeout(() => btnElement.classList.remove('shake'), 300);
+                }
+
             } else {
-                showFeedback("Coba lagi! 💪", "text-red-500");
-                speak("Salah, coba lagi.");
-                btnElement.classList.add('shake');
-                setTimeout(() => btnElement.classList.remove('shake'), 300);
+                // Math Logic (Add/Sub/Visual)
+                if (number === currentAnswer) {
+                    if (gameMode !== 'visual-count') {
+                        const qMark = document.getElementById('q-mark');
+                        if (qMark) {
+                            qMark.textContent = number;
+                            qMark.classList.remove('text-indigo-500', 'animate-pulse');
+                            qMark.classList.add('text-green-600', 'scale-125', 'transition-transform');
+                        }
+                    }
+
+                    score += 10;
+                    addScore(10);
+                    scoreText.textContent = score;
+                    showFeedback("Benar! 🎉", "text-green-500");
+                    speak("Benar!");
+                    btnElement.classList.add('correct-anim');
+                    setTimeout(() => btnElement.classList.remove('correct-anim'), 500);
+                    setTimeout(generateQuestion, 1500);
+                } else {
+                    showFeedback("Coba lagi! 💪", "text-red-500");
+                    speak("Salah, coba lagi.");
+                    btnElement.classList.add('shake');
+                    setTimeout(() => btnElement.classList.remove('shake'), 300);
+                }
             }
         }
 
@@ -911,17 +1294,14 @@
                 btn.textContent = i;
                 btn.setAttribute('aria-label', `Angka ${i}`);
                 
+                // Keyboard Nav (optional but good practice)
                 btn.onkeydown = (e) => handleGridNavigation(e, i, limit);
 
                 btn.onclick = () => {
                     if (gameMode) handleAnswer(i, btn);
                     else {
-                        addScore(10); // Tambah 10 koin saat klik biasa
+                        addScore(10); 
                         speak(i);
-                        const now = new Date();
-                        const timeString = now.getHours() + ':' + String(now.getMinutes()).padStart(2, '0');
-                        currentUser.history.push({ mode: `Klik Angka ${i}`, score: 10, time: timeString, username: currentUser.name });
-                        localStorage.setItem('currentUser', JSON.stringify(currentUser));
                         btn.classList.add('scale-90', 'brightness-110');
                         setTimeout(() => btn.classList.remove('scale-90', 'brightness-110'), 150);
                     }
@@ -930,24 +1310,44 @@
             }
         }
 
-        function checkLoginStatus() {
-            const storedUser = localStorage.getItem('currentUser');
-            if (storedUser) {
-                currentUser = JSON.parse(storedUser);
-                enterApp();
+        // --- AUTO LOGIN CHECK ---
+        function checkAutoLogin() {
+            const activeSessionKey = localStorage.getItem('belang_active_session');
+            if (activeSessionKey) {
+                const savedData = localStorage.getItem(activeSessionKey);
+                if (savedData) {
+                    try {
+                        currentUser = JSON.parse(savedData);
+                        
+                        // Update UI data
+                        pillUsername.textContent = currentUser.name.split(' ')[0]; 
+                        pillKelas.textContent = currentUser.kelas;
+                        miniAvatar.textContent = currentUser.avatar;
+                        updateScoreUI();
+
+                        // Sembunyikan login screen, tampilkan app
+                        loginScreen.classList.add('hidden');
+                        loginScreen.style.opacity = '0';
+                        
+                        appContainer.classList.remove('hidden');
+                        appContainer.style.opacity = '1';
+                        appContainer.style.transform = 'translateY(0)';
+                        
+                        // Optional: Sapa user kembali
+                        // setTimeout(() => speak(`Halo kembali ${currentUser.name}`), 1000);
+                    } catch (e) {
+                        console.error("Error loading session", e);
+                        localStorage.removeItem('belang_active_session');
+                    }
+                }
             }
         }
 
         createNumberGrid();
         loadVoices();
-        checkLoginStatus();
+        
+        // Jalankan pengecekan login saat halaman dimuat
+        checkAutoLogin();
     </script>
-    <!-- TOAST NOTIFICATION -->
-    <div id="toast-container" class="fixed bottom-4 left-0 right-0 z-[100] flex justify-center pointer-events-none">
-        <div id="toast-message" class="bg-green-500 text-white px-5 py-3 rounded-xl shadow-lg flex items-center gap-3 transform translate-y-full opacity-0 transition-all duration-300 ease-out-back" style="--tw-translate-y: 100%;">
-            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><path d="M22 4L12 14.01l-3-3"/></svg>
-            <span>Pesan Notifikasi</span>
-        </div>
-    </div>
-
+</body>
 </html>
