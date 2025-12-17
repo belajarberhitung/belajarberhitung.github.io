@@ -532,11 +532,11 @@
                 </div>
             </div>
 
-            <div id="game-panel" class="hidden glass-panel w-full rounded-[2rem] p-6 shadow-xl border-t-4 border-indigo-400 transform transition-all max-w-xl animate-pop">
+            <div id="game-panel" class="hidden glass-panel w-full rounded-[2rem] p-3 shadow-xl border-t-4 border-indigo-400 transform transition-all max-w-xl animate-pop">
                 <div class="flex flex-col md:flex-row justify-between items-center gap-6">
                     <div class="text-center md:text-left flex-1 w-full">
                         <span class="text-xs text-indigo-500 uppercase tracking-widest font-extrabold mb-2 block">Soal <span id="level-display" class="bg-indigo-100 px-2 py-0.5 rounded text-indigo-700 ml-1">(Level 5)</span></span>
-                        <div id="question-container" class="flex items-center justify-center md:justify-start flex-wrap gap-3 text-4xl font-bold text-gray-800 mt-2 min-h-[70px]"></div>
+                        <div id="question-container" class="flex items-center justify-center md:justify-start flex-wrap gap-3 text-4xl font-bold text-gray-800 mt-2 min-h-[70px] max-w-sm mx-auto"></div>
                     </div>
                     
                     <!-- UPDATED: Diberi ID untuk disembunyikan saat mode sorting -->
@@ -1253,7 +1253,7 @@
             // 2. flex-nowrap: Memaksa kartu tetap satu baris.
             // 3. justify-start: Agar scroll dimulai dari kiri di layar kecil.
             // 4. md:justify-center: Di layar besar, jika muat, kartu akan di tengah agar rapi.
-            cardsContainer.className = "flex flex-nowrap items-center gap-3 md:gap-5 w-full overflow-x-auto pb-6 pt-2 px-4 custom-scroll md:justify-center justify-start min-h-[140px]";
+            cardsContainer.className = "flex flex-wrap items-center gap-1 md:gap-2 w-full pb-6 pt-2 px-1 md:px-3 md:justify-center justify-center min-h-[140px]";
 
             numbers.forEach((num, index) => {
                 const badge = document.createElement('div');
@@ -1261,7 +1261,7 @@
                 // UPDATED Styling Responsif:
                 // w-16 (HP) -> sm:w-20 (Tablet) -> md:w-24 (Laptop)
                 // flex-shrink-0: Mencegah kartu gepeng, memaksa scroll muncul jika sempit.
-                badge.className = "sort-badge flex-shrink-0 bg-white text-gray-600 rounded-2xl border-b-[4px] md:border-b-[6px] border-gray-200 shadow-lg select-none w-16 h-16 sm:w-20 sm:h-20 md:w-24 md:h-24 flex items-center justify-center font-black text-2xl sm:text-3xl md:text-5xl transition-all transform hover:-translate-y-2 relative overflow-hidden group";
+                badge.className = "sort-badge flex-shrink-0 bg-white text-gray-600 rounded-xl border-b-[4px] md:border-b-[6px] border-gray-200 shadow-lg select-none w-14 h-14 sm:w-16 sm:h-16 md:w-20 md:h-20 flex items-center justify-center font-black text-xl sm:text-2xl md:text-4xl transition-all transform hover:-translate-y-2 relative overflow-hidden group";
                 
                 // Animasi muncul berurutan (Pop-in)
                 badge.style.animation = `popIn 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275) ${index * 0.1}s forwards`;
